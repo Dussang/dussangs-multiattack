@@ -1,0 +1,25 @@
+{{#if multiattack}}
+<fieldset class="dussangs-multiattack-roll-controls" data-multiattack-roll-controls>
+  <legend>{{ localize "dussangs-multiattack.Dialog.AttackCount" }}</legend>
+  <div class="dussangs-multiattack-counter">
+    <button type="button" data-multiattack-decrease data-tooltip="{{ localize "dussangs-multiattack.Dialog.Decrease" }}"
+            aria-label="{{ localize "dussangs-multiattack.Dialog.Decrease" }}">
+      <i class="fa-solid fa-minus" inert></i>
+    </button>
+    <input type="number" name="multiattack.count" data-multiattack-count value="{{ multiattack.count }}"
+           min="1" max="{{ multiattack.maximum }}" step="1">
+    <button type="button" data-multiattack-increase data-tooltip="{{ localize "dussangs-multiattack.Dialog.Increase" }}"
+            aria-label="{{ localize "dussangs-multiattack.Dialog.Increase" }}">
+      <i class="fa-solid fa-plus" inert></i>
+    </button>
+    <button type="button" class="dussangs-multiattack-all" data-multiattack-all>
+      {{ localize "dussangs-multiattack.Dialog.AllAttacks" }}
+    </button>
+  </div>
+  <label class="dussangs-multiattack-auto-damage">
+    <input type="checkbox" name="multiattack.autoDamage" data-multiattack-auto-damage
+           {{#if multiattack.autoDamage}}checked{{/if}}>
+    <span>{{ localize "dussangs-multiattack.Dialog.AutoDamage" }}</span>
+  </label>
+</fieldset>
+{{/if}}

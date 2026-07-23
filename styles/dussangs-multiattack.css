@@ -1,0 +1,43 @@
+.dussangs-multiattack-roll-controls .dussangs-multiattack-counter {
+  display: grid;
+  grid-template-columns: 2.25rem minmax(4rem, 1fr) 2.25rem auto;
+  gap: 0.375rem;
+  align-items: center;
+}
+
+.dussangs-multiattack-roll-controls button {
+  min-height: 2rem;
+}
+
+.dussangs-multiattack-roll-controls input[type="number"] {
+  text-align: center;
+}
+
+.dussangs-multiattack-roll-controls .dussangs-multiattack-all {
+  white-space: nowrap;
+}
+
+.dussangs-multiattack-roll-controls .dussangs-multiattack-auto-damage {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  margin-top: 0.5rem;
+}
+
+.dussangs-multiattack-activity-config {
+  margin-top: 0.75rem;
+}
+
+.dussangs-multiattack-activity-config .hint {
+  margin: 0.25rem 0 0.65rem;
+}
+
+@media (max-width: 420px) {
+  .dussangs-multiattack-roll-controls .dussangs-multiattack-counter {
+    grid-template-columns: 2.25rem minmax(3.5rem, 1fr) 2.25rem;
+  }
+
+  .dussangs-multiattack-roll-controls .dussangs-multiattack-all {
+    grid-column: 1 / -1;
+  }
+}

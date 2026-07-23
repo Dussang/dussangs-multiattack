@@ -1,0 +1,30 @@
+<fieldset class="dussangs-multiattack-activity-config" data-multiattack-activity-config>
+  <legend>{{ localize "dussangs-multiattack.Activity.SectionTitle" }}</legend>
+
+  <div class="form-group">
+    <label>{{ localize "dussangs-multiattack.Activity.UseActorCount.Name" }}</label>
+    <div class="form-fields">
+      <input type="checkbox" data-key="useActorAttackCount" {{ checked config.useActorAttackCount }}
+             {{ disabled (not editable) }}>
+    </div>
+    <p class="hint">{{ localize "dussangs-multiattack.Activity.UseActorCount.Hint" }}</p>
+  </div>
+
+  <div class="form-group">
+    <label>{{ localize "dussangs-multiattack.Activity.AttackCountFormula.Name" }}</label>
+    <div class="form-fields">
+      <input type="text" data-key="attackCountFormula" value="{{ config.attackCountFormula }}"
+             placeholder="1" {{ disabled (or config.useActorAttackCount (not editable)) }}>
+    </div>
+    <p class="hint">{{ localize "dussangs-multiattack.Activity.AttackCountFormula.Hint" }}</p>
+  </div>
+
+  <div class="form-group">
+    <label>{{ localize "dussangs-multiattack.Activity.RepeatConsumption.Name" }}</label>
+    <div class="form-fields">
+      <input type="checkbox" data-key="repeatConsumption" {{ checked config.repeatConsumption }}
+             {{ disabled (not editable) }}>
+    </div>
+    <p class="hint">{{ localize "dussangs-multiattack.Activity.RepeatConsumption.Hint" }}</p>
+  </div>
+</fieldset>
